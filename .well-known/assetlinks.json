@@ -1,0 +1,8 @@
+[{
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+        "namespace": "android_app",
+        "package_name": "com.remember.azhar",
+        "sha256_cert_fingerprints": ["21:4E:C6:76:7A:F7:ED:C1:07:30:24:46:BF:13:FA:91:58:8B:C1:57:9D:B5:82:49:A8:E8:76:42:9B:E9:54:26"]
+    }
+}]
