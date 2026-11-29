@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ee0a8"/><stop offset="1" stop-color="#0b6e57"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="pl" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#e4efe9"/><stop offset=".25" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+<linearGradient id="pr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d5e6de"/><stop offset=".25" stop-color="#f4faf7"/><stop offset="1" stop-color="#f4faf7"/></linearGradient>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="1.6"/></filter>
+</defs>
+<rect width="64" height="64" rx="18" fill="url(#g)"/>
+<rect width="64" height="32" rx="18" fill="url(#gl)"/>
+<ellipse cx="32" cy="52.500" rx="22" ry="3.200" fill="#04382c" opacity=".45" filter="url(#sh)"/>
+<path d="M32 50.500C25 45.500 17 45 10.500 47V26.500C17 24 25 24.500 32 30z" fill="#0b5a47" opacity=".5" transform="translate(0 2)"/>
+<path d="M32 50.500c7-5 15-5.500 21.500-3.500V26.500C47 24 39 24.500 32 30z" fill="#0b5a47" opacity=".5" transform="translate(0 2)"/>
+<path d="M32 49C25 44 17 43.500 10.500 45.500V24.500C17 22 25 22.500 32 28z" fill="url(#pl)"/>
+<path d="M32 49c7-5 15-5.500 21.500-3.500V24.500C47 22 39 22.500 32 28z" fill="url(#pr)"/>
+<path d="M32 28v21" stroke="#9cbfb2" stroke-width="1" stroke-linecap="round"/>
+<g fill="none" stroke="#79a898" stroke-width="1.300" stroke-linecap="round" opacity=".85">
+<path d="M15 29.500c4-.8 8 0 12 1.800"/><path d="M15 34c4-.8 8 0 12 1.800"/><path d="M15 38.500c4-.8 8 0 12 1.800"/>
+<path d="M49 29.500c-4-.8-8 0-12 1.800"/><path d="M49 34c-4-.8-8 0-12 1.800"/><path d="M49 38.500c-4-.8-8 0-12 1.800"/>
+</g>
+<path d="M32 9.500l2.600 5.900 5.900 2.600-5.900 2.600L32 26.500l-2.600-5.900-5.900-2.600 5.900-2.600z" fill="#fcd34d" stroke="#f59e0b" stroke-width=".6" stroke-linejoin="round"/>
+</svg>
