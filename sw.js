@@ -1,4 +1,4 @@
-const CACHE = 'remember-v50';
+const CACHE = 'remember-v51';
 
 async function precache() {
     const c = await caches.open(CACHE);
